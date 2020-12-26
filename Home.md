@@ -301,7 +301,11 @@ blockcmd
 ```Python
 #! /usr/bin/env python
 # -*- coding:utf-8 -*-
-import time
 def load_plugin():
-    mc.logout("示例加载成功！")
+    print('[AntiAnchor] 重生锚防爆加载成功！')
+def levelexplode(a): #注册爆炸监听
+    d = eval(a) #把传入的字符串数据转换为字典
+    if d['blockid'] == '-272' and d['dimensionid'] == '0':
+        mc.WriteWarn('AntiAnchor','已拦截位于主世界'+str(d['postion'])+'的重生锚爆炸')
+        return False #return False代表拦截，如果不拦截什么都不需要做
 ```
