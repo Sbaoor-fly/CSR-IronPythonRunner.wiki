@@ -60,9 +60,9 @@ mc. setPlayerBossBart(uuid,title,percent)
  - 设置uuid对应玩家标题为title，血条百分比为percent的boss血条
 
 mc.setPlayerSidebar(uuid,title,list)		
-		
 
  - 设置uuid对应玩家侧边栏，标题为title，内容为json格式的list
+
 mc.getPlayerItems(uuid)				
 					
  - 获取uuid对应玩家物品
