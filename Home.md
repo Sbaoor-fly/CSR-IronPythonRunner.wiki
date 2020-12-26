@@ -123,12 +123,9 @@ mc.sendModalForm(uuid, title, contest, button1,button2)
 ### ——Listeners——
 
 >load_name
-
-> - xuid —— 玩家对应xuid
-
-> - uuid ——玩家对应uuid
-
-> - playername —— 玩家名称
+    > - xuid —— 玩家对应xuid
+    > - uuid ——玩家对应uuid
+    > - playername —— 玩家名称
 
 player_left
 
