@@ -133,12 +133,12 @@ mc.setServerMotd(motd ,isshow)
 | :-----| :----: | ----: |
 |mobdie监听|否|生物死亡|
 |respawn监听|否|	玩家重生|
-|inputcommand监听|是玩家输入指令|
-|equippedarm监听|否玩家穿戴盔甲|
-|destroyblock监听|是玩家破坏方块|
-|inputtext监听|是玩家输入文本|
-|attack监听|是玩家攻击|
-|server_command监听|是服务器后台输入指令|
+|inputcommand监听|是|玩家输入指令|
+|equippedarm监听|否|玩家穿戴盔甲|
+|destroyblock监听|是|玩家破坏方块|
+|inputtext监听|是|玩家输入文本|
+|attack监听|是|玩家攻击|
+|server_command监听|是|服务器后台输入指令|
 |load_name监听|否|加载玩家名字|
 |player_left监听	|否|玩家退出|
 |formselect监听	|否|玩家选择表单|
@@ -146,6 +146,8 @@ mc.setServerMotd(motd ,isshow)
 |placeblock监听	|是|玩家放置方块|
 |levelexplode监听|是|方块/实体爆炸|
 |pistonpush监听|是|活塞推动方块|
+|blockcmd监听|是|命令方块执行命令|
+|npccmd监听|是|NPC执行命令|
 
 load_name
 
