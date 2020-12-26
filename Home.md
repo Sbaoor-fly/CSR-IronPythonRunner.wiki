@@ -124,6 +124,9 @@ mc.sendModalForm(uuid, title, contest, button1,button2)
 
  - 向uuid对应玩家发送一个模式对话框，返回表单id
 
+mc.setServerMotd(motd ,isshow)
+
+ - 设置服务器MOTD，isshow为一个bool值
 ### ——Listeners——
 
 load_name
@@ -285,6 +288,19 @@ npccmd
 
     dimensionid —— npc所在维度ID
 
+pistonpush
+
+    targetposition —— 被推动的方块所在位置
+
+    targetblockid —— 被推动的方块id
+
+    targetblockname ——被推动的方块名称
+     
+    dimensionid —— 活塞所在维度ID
+
+    blockid —— 活塞id
+
+    blockname —— 活塞名称
 blockcmd
 
     cmd —— 执行的命令
@@ -298,6 +314,8 @@ blockcmd
     tickdelay —— 执行间隔
 
 三、示例
+这里提供一个重生锚防炸的示例
+
 ```Python
 #! /usr/bin/env python
 # -*- coding:utf-8 -*-
