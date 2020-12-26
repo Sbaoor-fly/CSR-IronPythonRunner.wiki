@@ -352,6 +352,8 @@ def levelexplode(a): #注册爆炸监听
 或许我们可以利用IronPython的特性玩点好玩的
 
 ```Python
+#! /usr/bin/env python
+# -*- coding:utf-8 -*-
 from System import *  #没错，这是NET标准库
 def load_plugin():
     System.Console.WriteLine("示例插件加载成功！")
