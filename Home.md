@@ -131,8 +131,8 @@ mc.setServerMotd(motd ,isshow)
 
 | 监听器 | 是否可拦截 | 描述 |
 | :-----| :----: | ----: |
-|mobdie监听|否	生物死亡|
-|respawn监听|否	玩家重生|
+|mobdie监听|否|生物死亡|
+|respawn监听|否|	玩家重生|
 |inputcommand监听|是玩家输入指令|
 |equippedarm监听|否玩家穿戴盔甲|
 |destroyblock监听|是玩家破坏方块|
