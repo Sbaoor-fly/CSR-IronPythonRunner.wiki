@@ -11,7 +11,7 @@
 
 IronPythonRunner采用.NET框架下的IronPython解释器
 
-使用之前,请确保您已了解了IronPython的语法,可参考 [IronPython.org](https://ironpython.org)
+使用之前,请确保您已了解了IronPython的语法,可参考 [IronPython.org](https://ironpython.net)
 
 二、编写帮助文档  
 ### ——MCPYAPI——
