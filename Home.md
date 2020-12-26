@@ -334,6 +334,7 @@ blockcmd
     tickdelay —— 执行间隔
 
 三、示例
+
 这里提供一个重生锚防炸的示例
 
 ```Python
@@ -347,3 +348,16 @@ def levelexplode(a): #注册爆炸监听
         mc.WriteWarn('AntiAnchor','已拦截位于主世界'+str(d['postion'])+'的重生锚爆炸')
         return False #return False代表拦截，如果不拦截什么都不需要做
 ```
+
+或许我们可以利用IronPython的特性玩点好玩的
+
+```Python
+from System import *  #没错，这是NET标准库
+def load_plugin():
+    System.Console.WriteLine("示例插件加载成功！")
+```
+
+输出
+    >> 示例插件加载成功！
+
+怎么样，是不是很神奇（狗头）
