@@ -297,4 +297,11 @@ blockcmd
 
     tickdelay —— 执行间隔
 
-
+三、示例
+```Python
+#! /usr/bin/env python
+# -*- coding:utf-8 -*-
+import time
+def load_plugin():
+    mc.logout("示例加载成功！")
+```
