@@ -281,7 +281,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 (13) *placeblock*
 
-    玩家所在位置
+    XYZ —— 玩家所在位置
 
     position —— 方块所在位置
 
