@@ -3,7 +3,6 @@
 欢迎来到IronPythonRunner文档
 -------------------
 
-![RUNOOB 图标](https://www.minebbs.com/attachments/1604760854116-png.10881/)
 
 ## 一、说明
 
