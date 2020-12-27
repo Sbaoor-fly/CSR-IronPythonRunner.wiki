@@ -16,127 +16,127 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 二、API自定义接口 
 ### ——MCPYAPI——
 
-(1) mc.runcmd(cmd)
+(1) ```mc.runcmd(cmd)```
 							
  - 执行后台命令
 
-(2) mc.MCCSAPIVERSION()
+(2) ```mc.MCCSAPIVERSION()```
 
  - 返回CSR版本
 
-(3) mc.logout(msg)
+(3) ```mc.logout(msg)```
 	  									
  - 向控制台输出
 
-(4) mc.getOnLinePlayers()
+(4) ```mc.getOnLinePlayers()```
 								
  - 获取在线玩家
 
-(5) mc.getPlayerAbilities(uuid)
+(5) ```mc.getPlayerAbilities(uuid)```
 							
  - 获取uuid对应玩家能力表
 
-(6) mc.getPlayerAttributes(uuid)	
+(6) ```mc.getPlayerAttributes(uuid)```
 						
  - 获取uuid对应玩家属性表
 
-(7) mc.getPlayerEffects(uuid)	
+(7) ```mc.getPlayerEffects(uuid)```
 							
  - 获取uuid对应玩家所有效果表
 
-(8) mc.getscoreboard(uuid,scoreboardname)	
+(8) ```mc.getscoreboard(uuid,scoreboardname)```
 				
  - 获取对应uuid玩家特定计分板的数值
 
-(9) mc.addPlayerItem(uuid,id,aux ,count)		
+(9) ```mc.addPlayerItem(uuid,id,aux ,count)```	
 			
  - 为uuid对应玩家添加特定物品id和特定特殊值的物品count个
 
-(10) mc.setCommandDescribe(key,descripition)		
+(10) ```mc.setCommandDescribe(key,descripition)```
 			
  - 设置一个描述为description的key指令
 
-(11) mc.teleport(uuid,x,y,z,did)			
+(11) ```mc.teleport(uuid,x,y,z,did)```		
 					
  - 传送uuid对应玩家到did维度的x,y,z处
 
-(12) mc. setPlayerBossBart(uuid,title,percent)			
+(12) ```mc. setPlayerBossBart(uuid,title,percent)```		
 
  - 设置uuid对应玩家标题为title，血条百分比为percent的boss血条
 
-(13) mc.setPlayerSidebar(uuid,title,list)		
+(13) ```mc.setPlayerSidebar(uuid,title,list)```	
 
  - 设置uuid对应玩家侧边栏，标题为title，内容为json格式的list
 
-(14) mc.getPlayerItems(uuid)				
+(14) ```mc.getPlayerItems(uuid)```		
 					
  - 获取uuid对应玩家物品
 
-(15) mc.setPlayerPermissionAndGametype(uuid, modes)	
+(15) ```mc.setPlayerPermissionAndGametype(uuid, modes)```
 		
  - 设置uuid对应玩家新游戏与权限模式
 
-(16) mc.disconnectClient(uuid,tips)		
+(16) ```mc.disconnectClient(uuid,tips)```		
 					
  - 强制断开uuid对应玩家连接
 
-(17) mc.transferserver(uuid, addr, port)	
+(17) ```mc.transferserver(uuid, addr, port)```
 				
  - 传送uuid对应玩家到IP为addr的服务器port端口
 
-(18) mc.getPlayerMaxAttributes(uuid)		
+(18) ```mc.getPlayerMaxAttributes(uuid)```	
 					
  - 获取uuid对应玩家最大能力表
 
-(19) mc.tellraw(player,msg)
+(19) ```mc.tellraw(player,msg)```
 
  - 向对应玩家发送msg信息
 
-(20) mc.talkAs(uuid,msg)
+(20) ```mc.talkAs(uuid,msg)```
 
  - 模拟uuid对应玩家说一句话
 
-(21) mc.getPlayerMaxAttributes(uuid)	
+(21) ```mc.getPlayerMaxAttributes(uuid)```
 
  - 获取uuid对应玩家最大能力表
 
-(22) mc.sendSimpleForm(uuid,title,contest,buttons)
+(22) ```mc.sendSimpleForm(uuid,title,contest,buttons)```
 
  - 向uuid对应玩家发送一个简单的表单，返回表单id
 
-(23) mc.releaseForm(formid)
+(23) ```mc.releaseForm(formid)```
 
  - 放弃一个id为formid的表单
 
-(24) mc.removePlayerBossBar(uuid)
+(24) ```mc.removePlayerBossBar(uuid)```
 
  - 清除uuid对应玩家boss血条
 
-(25) mc.removePlayerSidebar(uuid)
+(25) ```mc.removePlayerSidebar(uuid)```
 
  - 清除uuid对应玩家侧边栏
 
-(26) mc.sendCustomForm(uuid,json)
+(26) ```mc.sendCustomForm(uuid,json)```
 
  - 向uuid对应玩家发送一个自定义表单，返回表单id
 
-(27) mc.sendModalForm(uuid, title, contest, button1,button2)
+(27) ```mc.sendModalForm(uuid, title, contest, button1,button2)```
 
  - 向uuid对应玩家发送一个模式对话框，返回表单id
 
-(28) mc.setServerMotd(motd ,isshow)
+(28) ```mc.setServerMotd(motd ,isshow)```
 
  - 设置服务器MOTD，isshow为一个bool值
 
-(29) mc.reName(uuid, name)
+(29) ```mc.reName(uuid, name)```
 
  - 重命名一个玩家
 
-(30) mc.runcmdAs(uuid, command)
+(30) ```mc.runcmdAs(uuid, command)```
 
  - 模拟玩家执行一个命令
 
-(31) mc.selectPlayer(uuid)
+(31) ```mc.selectPlayer(uuid)```
 
  - 查询uuid对应玩家基本信息
 
@@ -162,7 +162,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 |blockcmd监听|是|命令方块执行命令|
 |npccmd监听|是|NPC执行命令|
 
-(1) ```load_name```
+(1) *load_name*
 
     xuid —— 玩家对应xuid
 
