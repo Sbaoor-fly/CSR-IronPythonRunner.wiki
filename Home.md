@@ -452,6 +452,6 @@ def load_plugin():
 
 ## 四、用BDS调试插件
 
-IPYR加载插件的时候会以*load_plugin()*函数作为主入口
+IPYR加载插件的时候会以 *load_plugin()* 函数作为主入口
 
 如果插件里面没有这个函数，IPYR不会加载这个插件
