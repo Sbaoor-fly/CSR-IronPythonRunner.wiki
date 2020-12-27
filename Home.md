@@ -242,6 +242,8 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
     playername —— 玩家名称
 
+    ipport —— 玩家IP与端口
+
 
 (2) *player_left*
 
@@ -455,3 +457,7 @@ def load_plugin():
 IPYR加载插件的时候会以 *load_plugin()* 函数作为主入口
 
 如果插件里面没有这个函数，IPYR不会加载这个插件
+
+由于IPYR的特殊性，除了初始化ipy插件，在其他时候py插件出错不会提示错误信息
+
+这导致编写ipy插件对开发者的py编程水平要求很高
