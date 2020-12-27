@@ -40,7 +40,8 @@ IronPythonRunner采用.NET框架下的IronPython解释器
  - 设置一个共享数据,共享成功返回0，不成功返回1
 
 (5) ```Python
-mc.GetShareData(key)```
+mc.GetShareData(key)
+```
 
  - 获得一个共享数据,若无key则返回1
 
