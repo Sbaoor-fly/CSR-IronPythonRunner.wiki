@@ -162,7 +162,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 |blockcmd监听|是|命令方块执行命令|
 |npccmd监听|是|NPC执行命令|
 
-load_name
+(1) ```load_name```
 
     xuid —— 玩家对应xuid
 
