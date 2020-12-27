@@ -13,7 +13,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 使用之前,请确保您已了解了IronPython的语法,可参考 [IronPython.org](https://ironpython.net)
 
-二、API自定义接口 
+## 二、API自定义接口 
 ### ——MCPYAPI——
 
 (1) ```mc.runcmd(cmd)```
@@ -346,7 +346,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
     tickdelay —— 执行间隔
 
-三、示例
+## 三、示例
 
 这里提供一个重生锚防炸的示例
 
