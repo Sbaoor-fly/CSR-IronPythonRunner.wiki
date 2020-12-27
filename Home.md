@@ -185,7 +185,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
     cmd —— 后台输入的指令
 
-(4) *attack *
+(4) *attack*
 
     actorname —— 被攻击实体名称
 
