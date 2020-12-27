@@ -77,7 +77,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
  - 返回一个bool值判断文件夹是否存在
 
-### ——MCPYAPI——
+### MC玩家互动相关功能
 
 (1) ```mc.runcmd(cmd)```
 							
@@ -203,7 +203,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
  - 查询uuid对应玩家基本信息
 
-### ——Listeners——
+### MC核心玩法相关功能
 
 | 监听器 | 是否可拦截 | 描述 |
 | :-----| :----: | ----: |
