@@ -171,7 +171,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
     playername —— 玩家名称
 
 
-player_left
+(2) *player_left*
 
     xuid —— 玩家对应xuid
 
@@ -181,11 +181,11 @@ player_left
 
     ipport —— 玩家IP与端口
 
-server_command
+(3) *server_command*
 
     cmd —— 后台输入的指令
 
-attack 
+(4) *attack *
 
     actorname —— 被攻击实体名称
 
@@ -193,7 +193,7 @@ attack
 
     XYZ —— 玩家所处位置
 
-inputtext
+(5) *inputtext*
 
     msg —— 输入的文本
 
@@ -201,7 +201,7 @@ inputtext
 
     XYZ —— 玩家所在位置
 
-destroyblock 
+(6) *destroyblock*
 
     blockid —— 方块id
 
@@ -211,7 +211,7 @@ destroyblock
 
     blockname —— 方块名称
 
-mobdie
+(7) *mobdie*
 
     scrname —— 伤害源名称
 
@@ -221,7 +221,7 @@ mobdie
 
     playername —— 若为玩家死亡则附带此项
 
-respawn
+(8) *respawn*
 
     XYZ —— 玩家所在位置
 
@@ -229,7 +229,7 @@ respawn
 
     playername —— 玩家名称
 
-inputcommand 
+(9) *inputcommand*
 
     cmd —— 玩家输入的指令
 
@@ -239,7 +239,7 @@ inputcommand
 
     XYZ —— 玩家所在位置
 
-equippedarm
+(10) *equippedarm*
 
     itemid —— 物品id
 
@@ -253,7 +253,7 @@ equippedarm
 
     XYZ —— 玩家所在位置
 
-formselect
+(11) *formselect*
 
     formid —— 表单id
 
@@ -263,7 +263,7 @@ formselect
 
     playername —— 玩家名称
 
-useitem
+(12) *useitem*
 
      itemid —— 物品id
 
@@ -279,7 +279,7 @@ useitem
 
     position —— 方块所在位置
 
-placeblock
+(13) *placeblock*
 
     玩家所在位置
 
@@ -289,7 +289,7 @@ placeblock
 
     blockname —— 方块名字
 
-levelexplode
+(14) *levelexplode*
 
     blockid —— 爆炸方块id
 
@@ -305,7 +305,7 @@ levelexplode
 
     dimensionid —— 爆炸所在维度ID
 
-npccmd
+(15) *npccmd*
 
     npcname —— npc名称
 
@@ -321,7 +321,7 @@ npccmd
 
     dimensionid —— npc所在维度ID
 
-pistonpush
+(16) *pistonpush*
 
     targetposition —— 被推动的方块所在位置
 
@@ -334,7 +334,7 @@ pistonpush
     blockid —— 活塞id
 
     blockname —— 活塞名称
-blockcmd
+(17) *blockcmd*
 
     cmd —— 执行的命令
 
