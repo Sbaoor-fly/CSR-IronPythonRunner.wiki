@@ -233,6 +233,8 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 |pistonpush监听|是|活塞推动方块|
 |blockcmd监听|是|命令方块执行命令|
 |npccmd监听|是|NPC执行命令|
+|openchest监听|是|开启箱子|
+|closechest|否|关闭箱子|
 
 (1) *load_name*
 
@@ -339,11 +341,11 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 (12) *useitem*
 
-     itemid —— 物品id
+    itemid —— 物品id
 
     itemcount —— 物品数量
 
-     itemname —— 物品名字
+    itemname —— 物品名字
 
     itemaux —— 物品特殊值
 
@@ -359,9 +361,11 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
     position —— 方块所在位置
 
-    blockcount —— 方块数量
+    blockid —— 方块id
 
     blockname —— 方块名字
+
+    dimensionid —— 方块所在维度ID
 
 (14) *levelexplode*
 
@@ -419,6 +423,30 @@ IronPythonRunner采用.NET框架下的IronPython解释器
     type —— 执行者类型
 
     tickdelay —— 执行间隔
+
+(13) *openchest*
+
+    XYZ —— 玩家所在位置
+
+    position —— 箱子所在位置
+
+    blockid —— 箱子id
+
+    blockname —— 箱子名字
+
+    dimensionid —— 箱子所在维度ID
+
+(13) *colsechest*
+
+    XYZ —— 玩家所在位置
+
+    position —— 箱子所在位置
+
+    blockid —— 箱子id
+
+    blockname —— 箱子名字
+
+    dimensionid —— 箱子所在维度ID
 
 ## 三、示例
 
