@@ -30,6 +30,8 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
  - 向文件中追加写入
 
+[例] tool.AppendAllText('ironpyton.txt','hello,ironpython')
+
 (3) ```tool.ReadAllLine(path)```
 
  - 返回一个list，每个value为文件的每一行
