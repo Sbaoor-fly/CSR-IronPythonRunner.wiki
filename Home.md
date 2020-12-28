@@ -22,63 +22,63 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 ### 通用数据处理
 
-(1) ```mc.WriteAllText(path,text)```
+(1) ```tool.WriteAllText(path,text)```
 
  - 覆盖式写入文件
 
-(2) ```mc.AppendAllText(path,text)```
+(2) ```tool.AppendAllText(path,text)```
 
  - 向文件中追加写入
 
-(3) ```mc.ReadAllLine(path)```
+(3) ```tool.ReadAllLine(path)```
 
  - 返回一个list，每个value为文件的每一行
 
-(4) ```mc.ShareData(key,value)```
+(4) ```tool.ShareData(key,value)```
 
  - 设置一个共享数据,共享成功返回0，不成功返回1
 
-(5) ```mc.GetShareData(key)```
+(5) ```tool.GetShareData(key)```
 
  - 获得一个共享数据,若无key则返回1
 
-(6) ```mc.ChangeShareData```
+(6) ```tool.ChangeShareData```
 
  - 修改共享数据,修改成功返回0，不成功返回1
 
-(7) ```mc.RemoveShareData(key)```
+(7) ```tool.RemoveShareData(key)```
 
  - 移除共享数据,移除成功返回0，不成功返回1
 
-(8) ```mc.WriteInfo(PluginName,msg)```
+(8) ```tool.WriteInfo(PluginName,msg)```
 
  - 以INFO格式向控制台输出
 
-(9) ```mc.WriteWarn(PluginName,msg)```
+(9) ```tool.WriteWarn(PluginName,msg)```
 
  - 以WARN格式向控制台输出
 
-(10) ```mc.WorkingPath()```
+(10) ```tool.WorkingPath()```
 
  - 返回BDS完整工作路径
 
-(11) ```mc.HttpPost(Url,DataStr)```
+(11) ```tool.HttpPost(Url,DataStr)```
 
  - 发起一个非异步HttpPost请求
 
-(12) ```mc.HttpGet(Url,DataStr)```
+(12) ```tool.HttpGet(Url,DataStr)```
 
  - 发起一个非异步HttpGet请求
 
-(13) ```mc.CreateDir(path)```
+(13) ```tool.CreateDir(path)```
 
  - 创建文件夹
 
-(14) ```mc.IfFile(path)```
+(14) ```tool.IfFile(path)```
 
  - 返回一个bool值判断文件是否存在
 
-(15) ```mc.IfDir(path)```
+(15) ```tool.IfDir(path)```
 
  - 返回一个bool值判断文件夹是否存在
 
