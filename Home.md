@@ -424,7 +424,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
     tickdelay —— 执行间隔
 
-(13) *openchest*
+(18) *openchest*
 
     XYZ —— 玩家所在位置
 
@@ -436,7 +436,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
     dimensionid —— 箱子所在维度ID
 
-(13) *colsechest*
+(19) *colsechest*
 
     XYZ —— 玩家所在位置
 
