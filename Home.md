@@ -216,24 +216,24 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 | 监听器 | 是否可拦截 | 描述 |
 | :-----| :----: | ----: |
-|mobdie监听|否|生物死亡|
-|respawn监听|否|	玩家重生|
-|inputcommand监听|是|玩家输入指令|
-|equippedarm监听|否|玩家穿戴盔甲|
-|destroyblock监听|是|玩家破坏方块|
-|inputtext监听|是|玩家输入文本|
-|attack监听|是|玩家攻击|
-|server_command监听|是|服务器后台输入指令|
-|load_name监听|否|加载玩家名字|
-|player_left监听	|否|玩家退出|
-|formselect监听	|否|玩家选择表单|
-|useitem监听	|是|玩家使用物品|
-|placeblock监听	|是|玩家放置方块|
-|levelexplode监听|是|方块/实体爆炸|
-|pistonpush监听|是|活塞推动方块|
-|blockcmd监听|是|命令方块执行命令|
-|npccmd监听|是|NPC执行命令|
-|openchest监听|是|开启箱子|
+|mobdie|否|生物死亡|
+|respawn|否|	玩家重生|
+|inputcommand|是|玩家输入指令|
+|equippedarm|否|玩家穿戴盔甲|
+|destroyblock|是|玩家破坏方块|
+|inputtext|是|玩家输入文本|
+|attack|是|玩家攻击|
+|server_command|是|服务器后台输入指令|
+|load_name|否|加载玩家名字|
+|player_left	|否|玩家退出|
+|formselect	|否|玩家选择表单|
+|useitem|是|玩家使用物品|
+|placeblock	|是|玩家放置方块|
+|levelexplode|是|方块/实体爆炸|
+|pistonpush|是|活塞推动方块|
+|blockcmd|是|命令方块执行命令|
+|npccmd|是|NPC执行命令|
+|openchest|是|开启箱子|
 |closechest|否|关闭箱子|
 
 (1) *load_name*
