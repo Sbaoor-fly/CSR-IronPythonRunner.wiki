@@ -24,8 +24,20 @@
 
 (7) ```unexpected token 'x'```
 
- - 符号错误，检查是否多余/缺失符号
+ - 符号错误，检查是否多余或者缺失符号
 
 (8) ```Non-ASCII character '\xxx' in file xxx```
 
  - 编码错误，请使用utf8编码
+
+(9) ```WindowError```
+
+ - 可能是由于用判断文件夹的方法判断文件是否存在而导致的，或反之
+
+(9) ```expected xxxr, got xxx```
+
+ - 传入数据的类型错误
+
+(10) ```xxx() takes exactly x arguments (x given)```
+
+ - 函数的参数缺少或者多余
