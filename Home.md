@@ -219,6 +219,53 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 (33)```mc.creatGUI()```
 
  - 创建GUI对象
+
+### 社区对接API
+
+(1) ```pfapi.AddMoney(playername,value)```
+
+ - 增加玩家计分板金钱
+
+(2) ```pfapi.RemoveMoney(playername,value)```
+
+ - 扣除玩家计分板金钱
+
+(3) ```pfapi.GetMoney(playername)```
+
+ - 获取玩家计分板金钱
+
+(4) ```pfapi.GetUUID(playername)```
+
+ - 获取玩家UUID
+
+(5) ```pfapi.HasOpPermission(playername)```
+
+ - 返回一个bool值判断玩家是否有op权限
+
+(6) ```pfapi.FeedbackTellraw(playername,msg)```
+
+ - 返回tellraw消息发送玩家Actionbar信息
+
+(7) ```pfapi.SendActionbar(playername,msg)```
+
+ - 发送玩家Actionbar信息
+
+(8) ```pfapi.AddCommandDescribe(key,describe)```
+
+ - 添加指令描述
+
+(9) ```pfapi.DelCommandDescribe(key)```
+
+ - 删除指令描述
+
+(10) ```pfapi.ExecuteCmd(cmd)```
+
+ - 运行服务器命令(自动拦截刷屏)
+
+(11) ```pfapi.ExecuteCmdAs(playername,cmd)```
+
+ - 运行玩家命令(自动拦截刷屏)
+
 ### MC核心玩法相关功能
 
 | 监听器 | 是否可拦截 | 描述 |
