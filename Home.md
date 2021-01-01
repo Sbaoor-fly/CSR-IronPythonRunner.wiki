@@ -212,6 +212,13 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
  - 查询uuid对应玩家基本信息
 
+(32) ```mc.creatPlayerObject(uuid)```
+
+ - 创建玩家指针对象
+
+(33)```mc.creatGUI()```
+
+ - 创建GUI对象
 ### MC核心玩法相关功能
 
 | 监听器 | 是否可拦截 | 描述 |
@@ -264,6 +271,8 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 (4) *attack*
 
     actorname —— 被攻击实体名称
+
+    playername ——攻击者名称
 
     dimensionid —— 玩家所在维度ID
 
