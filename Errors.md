@@ -34,7 +34,7 @@
 
  - 可能是由于用判断文件夹的方法判断文件是否存在而导致的，或反之
 
-(9) ```expected xxxr, got xxx```
+(9) ```expected xxx, got xxx```
 
  - 传入数据的类型错误
 
