@@ -108,3 +108,15 @@ def useitem(a):
 
 ## 六、load_plugin()函数是什么
 load_plugin()是Python逻辑的入口文件，需要包含mod的初始的处理函数。这些初始化函数中，可以做一些自定义的初始化操作,例如注册指令和检查插件所需的配置文件是否存在。
+
+## 七、开始行动吧
+
+首先阅读API & Listners熟悉各种API函数及其作用
+
+完全理解后，在Linsters事件中找几个自己感兴趣的，尝试添加到mod里，看能不能生效吧！
+
+熟悉ipyr插件编写入门后，可以查看IPYRDemo来学习CreateGUI和指针组件的使用。
+
+熟悉了ipyrSDK的用法后，可以继续阅读[这个网站](https://www.runoob.com/python/python-tutorial.html) 的“高级特性”，“面向对象编程”，“常用内建模块”，有助于使用python编写出更复杂的玩法逻辑。
+
+遇到自身没法解决的问题时，及时和开发者沟通反馈（可通过MineBSS或者GitHub提交issues）。
