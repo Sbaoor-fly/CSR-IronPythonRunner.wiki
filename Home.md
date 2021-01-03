@@ -32,4 +32,4 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 1. 在VScode或者VS的新建作品→python项目
 
-2.在 MineBBS [菜鸟教程](https://www.minebbs.com/resources/api-ironpythonrunner.1836/)
+2.在 [MineBBS](https://www.minebbs.com/resources/api-ironpythonrunner.1836/) 或者 [GitHub](https://github.com/Sbaoor-fly/CSR-IronPythonRunner/releases) 处下载IronPythonRunner
