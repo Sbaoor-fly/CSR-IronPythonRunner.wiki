@@ -30,4 +30,6 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 ## 三、第一个脚本Mod
 
-. 在VScode或者VS的新建作品→python项目
+1. 在VScode或者VS的新建作品→python项目
+
+2.在 MineBBS [菜鸟教程](https://www.minebbs.com/resources/api-ironpythonrunner.1836/)
