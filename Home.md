@@ -82,5 +82,23 @@ def load_plugin():
     print('示例插件已加载！')
 
 def useitem(a):
-    d = eval(a)
 ```
+其中useitem监听器会传回一个json，需要我们用eval()函数将其转化成python可以操作的dict
+
+要解析这个dict，就需要知道每个key对应的数据是什么可以到[这里](https://github.com/Sbaoor-fly/CSR-IronPythonRunner/wiki/API-&-Listeners)来查看监听器获得的返回数据。
+
+接下来我们继续完善插件
+
+```python
+#! /usr/bin/env python
+# -*- coding:utf-8 -*-
+
+def load_plugin():
+    print('示例插件已加载！')
+
+def useitem(a):
+    d = eval(a)
+    mc.addPlayerItem(d['uuid'],diamond_sword,0,1)
+```
+
+这样就可以做到在点击方块的时候给玩家一把钻石剑，接下来把ipy插件放进ipy文件夹，然后开服测试
