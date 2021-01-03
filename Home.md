@@ -28,8 +28,24 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 脚本开发就是一个监听事件与调用组件的过程，配合自己的逻辑来实现很酷的玩法
 
-## 三、第一个脚本Mod
+## 三、搭建开发环境
 
-1. 在VScode或者VS的新建作品→python项目
+1. 在VScode或者VS的新建作品→python项目，把后缀改为.net.py
 
-2.在 [MineBBS](https://www.minebbs.com/resources/api-ironpythonrunner.1836/) 或者 [GitHub](https://github.com/Sbaoor-fly/CSR-IronPythonRunner/releases) 处下载IronPythonRunner
+2.在 [MineBBS](https://www.minebbs.com/resources/api-ironpythonrunner.1836/) 或者 [GitHub](https://github.com/Sbaoor-fly/CSR-IronPythonRunner/releases) 处下载IronPythonRunner，注意IronPythonRunner需要作为BDSNETRunner的子mod运行
+
+3.从releases中取出SDK文件夹中的py文件放到你的插件项目同级目录
+
+这样开发环境就搭建完成。
+
+## 四、IronPython入门
+
+python是一门很容易入门的编程语言，没有接触过python的开发者可以先浏览[这个网站](https://www.runoob.com/python/python-tutorial.html)的下面这些页面，跟着上面的示例代码来了解python：
+
+ - python环境搭建
+ - python基础语法
+ - python函数
+ - python字符串
+ - python模块
+ - python内置函数
+    - 定义函数
