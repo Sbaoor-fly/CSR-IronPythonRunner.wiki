@@ -10,7 +10,7 @@
 
  - 通常是在def行尾部没有":"造成的
 
-(4) ```global name 'xx' is not defineV```
+(4) ```global name 'xx' is not defined```
 
  - 使用了未定义过的变量
 
