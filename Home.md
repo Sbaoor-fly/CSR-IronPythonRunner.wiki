@@ -30,7 +30,7 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 
 ## 三、搭建开发环境
 
-1. 在VScode或者VS的新建作品→python项目，把后缀改为.net.py
+1.在VScode或者VS的新建作品→python项目，把后缀改为.net.py
 
 2.在 [MineBBS](https://www.minebbs.com/resources/api-ironpythonrunner.1836/) 或者 [GitHub](https://github.com/Sbaoor-fly/CSR-IronPythonRunner/releases) 处下载IronPythonRunner，注意IronPythonRunner需要作为BDSNETRunner的子mod运行
 
@@ -82,6 +82,7 @@ def load_plugin():
     print('示例插件已加载！')
 
 def useitem(a):
+    pass
 ```
 其中useitem监听器会传回一个json，需要我们用eval()函数将其转化成python可以操作的dict
 
