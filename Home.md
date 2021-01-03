@@ -43,9 +43,44 @@ IronPythonRunner采用.NET框架下的IronPython解释器
 python是一门很容易入门的编程语言，没有接触过python的开发者可以先浏览[这个网站](https://www.runoob.com/python/python-tutorial.html)的下面这些页面，跟着上面的示例代码来了解python：
 
  - python环境搭建
+    - python安装
+    - 系统环境变量配置
  - python基础语法
+    - python标识符
+    - python保留符
+    - 行和缩进
  - python函数
+    - 定义一个函数
+    - 函数调用
+    - 参数传递
  - python字符串
+    - 访问字符串中的值
+    - python转义字符
+    - python字符串格式化
  - python模块
+    - import语句
+    - PYTHONPATH变量
  - python内置函数
-    - 定义函数
+
+## 五、第一个ipy脚本插件
+
+1.用VScode打开你的插件项目文件并配置环境变量
+
+2.引用mc模块和tool模块，输入'mc.'查看是否有自动补全，如果没有的话就把mc.py也用VScode打开
+
+3.实现右键方块时获得钻石剑
+
+我们通过监听UseItemEvent，然后在响应函数里用addPlyerItem函数向玩家背包添加物品。
+
+首先我们创建一个useitem监听器
+
+```python
+#! /usr/bin/env python
+# -*- coding:utf-8 -*-
+
+def load_plugin():
+    print('示例插件已加载！')
+
+def useitem(a):
+    d = eval(a)
+```
