@@ -1,4 +1,4 @@
-（1) ```list.index(item): item not in list```
+(1) ```list.index(item): item not in list```
 
  - list中无此值
 
