@@ -49,3 +49,5 @@
 (12) ```dictionary changed size during iteration```
 
  - 字典在遍历的时候不能删除元素，可以新建一个list来访问字典来避免
+
+更多请参阅[这里](https://www.runoob.com/python/python-exceptions.html)
