@@ -77,7 +77,7 @@ python是一门很容易入门的编程语言，没有接触过python的开发�
 ```python
 #! /usr/bin/env python
 # -*- coding:utf-8 -*-
-
+import mc
 def load_plugin():
     print('示例插件已加载！')
 
@@ -93,7 +93,7 @@ def useitem(a):
 ```python
 #! /usr/bin/env python
 # -*- coding:utf-8 -*-
-
+import mc
 def load_plugin():
     print('示例插件已加载！')
 
