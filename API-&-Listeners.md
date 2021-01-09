@@ -270,6 +270,7 @@
 |npccmd|是|NPC执行命令|
 |openchest|是|开启箱子|
 |closechest|否|关闭箱子|
+|server_cmdoutput|是|服务器后台输出|
 
 (1) *load_name*
 
