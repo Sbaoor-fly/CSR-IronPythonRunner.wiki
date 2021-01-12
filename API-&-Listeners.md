@@ -201,6 +201,11 @@
 
  - 创建GUI对象
 
+(34) ```mc.MCPYAPIVERSION()```
+
+ - 返回当前IronPythonRunner版本
+
+
 ### 社区对接API
 
 (1) ```pfapi.AddMoney(playername,value)```
