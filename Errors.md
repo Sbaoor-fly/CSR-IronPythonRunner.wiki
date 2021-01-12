@@ -16,7 +16,7 @@
 
 (5) ```syntax error```
 
- - 语法错误，可能是由于输入了两个"."而引起的
+ - 语法错误
 
 (6) ```EOL while scanning single-quoted string```
 
