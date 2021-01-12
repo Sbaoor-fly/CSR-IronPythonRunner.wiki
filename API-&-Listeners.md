@@ -31,13 +31,13 @@
 
  - 移除共享数据,移除成功返回0，不成功返回1
 
-(8) ```tool.WriteInfo(PluginName,msg)```
+(8) ```tool.ShareFunc(key,func)```
 
- - 以INFO格式向控制台输出
+ - 共享一个函数对象
 
-(9) ```tool.WriteWarn(PluginName,msg)```
+(9) ```tool.GetShareFunc(key)```
 
- - 以WARN格式向控制台输出
+ - 获得一个函数对象
 
 (10) ```tool.WorkingPath()```
 
@@ -486,3 +486,6 @@
 
     dimensionid —— 箱子所在维度ID
 
+(20) *server_cmdoutput*
+
+    output —— 后台输出的信息
