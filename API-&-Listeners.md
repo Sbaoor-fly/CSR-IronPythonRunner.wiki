@@ -242,7 +242,6 @@
 
     playername —— 玩家名称
 
-    ipport —— 玩家IP与端口
 
 
 (2) *player_left*
@@ -253,7 +252,6 @@
 
     playername —— 玩家名称
 
-    ipport —— 玩家IP与端口
 
 (3) *server_command*
 
@@ -263,13 +261,15 @@
 
     actorname —— 被攻击实体名称
 
-    playername ——攻击者名称
+    playername —— 攻击者名称
 
     dimensionid —— 玩家所在维度ID
 
     XYZ —— 玩家所处位置
 
 (5) *inputtext*
+
+    playername —— 玩家名称
 
     msg —— 输入的文本
 
@@ -278,6 +278,8 @@
     XYZ —— 玩家所在位置
 
 (6) *destroyblock*
+
+    playername —— 玩家名称
 
     blockid —— 方块id
 
@@ -317,6 +319,8 @@
 
 (10) *equippedarm*
 
+    playername —— 玩家名称
+
     itemid —— 物品id
 
     itemcount —— 物品数量
@@ -341,6 +345,8 @@
 
 (12) *useitem*
 
+    playername —— 玩家名称
+
     itemid —— 物品id
 
     itemcount —— 物品数量
@@ -356,6 +362,8 @@
     position —— 方块所在位置
 
 (13) *placeblock*
+
+    playername —— 玩家名称
 
     XYZ —— 玩家所在位置
 
@@ -426,6 +434,8 @@
 
 (18) *openchest*
 
+    playername —— 玩家名称
+
     XYZ —— 玩家所在位置
 
     position —— 箱子所在位置
@@ -437,6 +447,8 @@
     dimensionid —— 箱子所在维度ID
 
 (19) *colsechest*
+
+    playername —— 玩家名称
 
     XYZ —— 玩家所在位置
 
