@@ -211,28 +211,28 @@
 
 ### MC核心玩法相关功能
 
-| 监听器 | 是否可拦截 | 描述 |
-| :-----| :----: | ----: |
-|mobdie|否|生物死亡|
-|respawn|否|	玩家重生|
-|inputcommand|是|玩家输入指令|
-|equippedarm|否|玩家穿戴盔甲|
-|destroyblock|是|玩家破坏方块|
-|inputtext|是|玩家输入文本|
-|attack|是|玩家攻击|
-|server_command|是|服务器后台输入指令|
-|load_name|否|加载玩家名字|
-|player_left	|否|玩家退出|
-|formselect	|否|玩家选择表单|
-|useitem|是|玩家使用物品|
-|placeblock	|是|玩家放置方块|
-|levelexplode|是|方块/实体爆炸|
+| 监听器 | 是否可拦截 |对应事件| 描述 |
+| :-----| :----: | :----: | ----: |
+|mobdie|否|MobDieEvent|生物死亡|
+|respawn|否|RespawnEvent|玩家重生|
+|inputcommand|是|InputCommandEvent|玩家输入指令|
+|equippedarm|否|EquippedArmorEvent|玩家穿戴盔甲|
+|destroyblock|是|DestroyBlockEvent|玩家破坏方块|
+|inputtext|是|InputTextEvent|玩家输入文本|
+|attack|是|AttackEvent|玩家攻击|
+|server_command|是|ServerCmdEvent|后台输入指令|
+|load_name|否|LoadNameEvent|加载玩家名字|
+|player_left|否|PlayerLeftEvent|玩家退出|
+|formselect|否|玩家选择表单|
+|useitem|是|UseItemEvent|玩家使用物品|
+|placeblock|是|PlacedBlockEvent|玩家放置方块|
+|levelexplode|是|LevelExplodeEvent|方块/实体爆炸|
 |pistonpush|是|活塞推动方块|
-|blockcmd|是|命令方块执行命令|
-|npccmd|是|NPC执行命令|
-|openchest|是|开启箱子|
-|closechest|否|关闭箱子|
-|server_cmdoutput|是|服务器后台输出|
+|blockcmd|是|BlockCmdEvent|命令方块执行命令|
+|npccmd|是|NpcCmdEvent|NPC执行命令|
+|openchest|是|StartOpenChestEvent|开启箱子|
+|closechest|否|StopOpenChestEvent|关闭箱子|
+|server_cmdoutput|是|ServerCmdOutputEvent|后台输出|
 
 (1) *load_name*
 
