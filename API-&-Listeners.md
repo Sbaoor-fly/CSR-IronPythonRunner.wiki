@@ -73,99 +73,107 @@
 
  - 返回CSR版本
 
-(3) ```mc.logout(msg)```
+(3) ```mc.MCPYAPIVERSION()```
+
+ - 返回当前IronPythonRunner版本
+
+(4) ```mc.AnalysisEvent()```
+
+ - 解析一个事件数据
+
+(5) ```mc.logout(msg)```
 	  									
  - 向控制台输出
 
-(4) ```mc.getOnLinePlayers()```
+(6) ```mc.getOnLinePlayers()```
 								
  - 获取在线玩家
 
-(5) ```mc.getPlayerAbilities(uuid)```
+(7) ```mc.getPlayerAbilities(uuid)```
 							
  - 获取uuid对应玩家能力表
 
-(6) ```mc.getPlayerAttributes(uuid)```
+(8) ```mc.getPlayerAttributes(uuid)```
 						
  - 获取uuid对应玩家属性表
 
-(7) ```mc.getPlayerEffects(uuid)```
+(9) ```mc.getPlayerEffects(uuid)```
 							
  - 获取uuid对应玩家所有效果表
 
-(8) ```mc.getscoreboard(uuid,scoreboardname)```
+(10) ```mc.getscoreboard(uuid,scoreboardname)```
 				
  - 获取对应uuid玩家特定计分板的数值
 
-(9) ```mc.addPlayerItem(uuid,id,aux ,count)```	
+(11) ```mc.addPlayerItem(uuid,id,aux ,count)```	
 			
  - 为uuid对应玩家添加特定物品id和特定特殊值的物品count个
 
-(10) ```mc.setCommandDescribe(key,descripition)```
+(12) ```mc.setCommandDescribe(key,descripition)```
 			
  - 设置一个描述为description的key指令
 
-(11) ```mc.teleport(uuid,x,y,z,did)```		
+(13) ```mc.teleport(uuid,x,y,z,did)```		
 					
  - 传送uuid对应玩家到did维度的x,y,z处
 
-(12) ```mc. setPlayerBossBart(uuid,title,percent)```		
+(14) ```mc. setPlayerBossBart(uuid,title,percent)```		
 
  - 设置uuid对应玩家标题为title，血条百分比为percent的boss血条
 
-(13) ```mc.setPlayerSidebar(uuid,title,list)```	
+(15) ```mc.setPlayerSidebar(uuid,title,list)```	
 
  - 设置uuid对应玩家侧边栏，标题为title，内容为json格式的list
 
-(14) ```mc.getPlayerItems(uuid)```		
+(16) ```mc.getPlayerItems(uuid)```		
 					
  - 获取uuid对应玩家物品
 
-(15) ```mc.setPlayerPermissionAndGametype(uuid, modes)```
+(17) ```mc.setPlayerPermissionAndGametype(uuid, modes)```
 		
  - 设置uuid对应玩家新游戏与权限模式
 
-(16) ```mc.disconnectClient(uuid,tips)```		
+(18) ```mc.disconnectClient(uuid,tips)```		
 					
  - 强制断开uuid对应玩家连接
 
-(17) ```mc.transferserver(uuid, addr, port)```
+(19) ```mc.transferserver(uuid, addr, port)```
 				
  - 传送uuid对应玩家到IP为addr的服务器port端口
 
-(18) ```mc.getPlayerMaxAttributes(uuid)```	
+(20) ```mc.getPlayerMaxAttributes(uuid)```	
 					
  - 获取uuid对应玩家最大能力表
 
-(19) ```mc.tellraw(player,msg)```
+(21) ```mc.tellraw(player,msg)```
 
  - 向对应玩家发送msg信息
 
-(20) ```mc.talkAs(uuid,msg)```
+(22) ```mc.talkAs(uuid,msg)```
 
  - 模拟uuid对应玩家说一句话
 
-(21) ```mc.getPlayerMaxAttributes(uuid)```
+(23) ```mc.getPlayerMaxAttributes(uuid)```
 
  - 获取uuid对应玩家最大能力表
 
-(22) ```mc.sendSimpleForm(uuid,title,contest,buttons)```
+(24) ```mc.sendSimpleForm(uuid,title,contest,buttons)```
 
  - 向uuid对应玩家发送一个简单的表单，返回表单id
 
-(23) ```mc.releaseForm(formid)```
+(25) ```mc.releaseForm(formid)```
 
  - 放弃一个id为formid的表单
 
-(24) ```mc.removePlayerBossBar(uuid)```
+(26) ```mc.removePlayerBossBar(uuid)```
 
  - 清除uuid对应玩家boss血条
 
-(25) ```mc.removePlayerSidebar(uuid)```
+(27) ```mc.removePlayerSidebar(uuid)```
 
  - 清除uuid对应玩家侧边栏
 
-(26) ```mc.sendCustomForm(uuid,json)```
+(28) ```mc.sendCustomForm(uuid,json)```
 
  - 向uuid对应玩家发送一个自定义表单，返回表单id
 
@@ -173,84 +181,33 @@
 '{"content":[{"type":"label","text":"这是一个文本标签"},{"placeholder":"水印文本","default":"","type":"input","text":""},{"default":true,"type":"toggle","text":"开关~或许是吧"},{"min":0.0,"max":10.0,"step":2.0,"default":3.0,"type":"slider","text":"游标滑块！？"},{"default":1,"steps":["Step 1","Step 2","Step 3"],"type":"step_slider","text":"矩阵滑块？!"},{"default":1,"options":["Option 1","Option 2","Option 3"],"type":"dropdown","text":"如你所见，下拉框"}], "type":"custom_form","title":"这是一个自定义窗体"}'
 ```
 
-(27) ```mc.sendModalForm(uuid, title, contest, button1,button2)```
+(29) ```mc.sendModalForm(uuid, title, contest, button1,button2)```
 
  - 向uuid对应玩家发送一个模式对话框，返回表单id
 
-(28) ```mc.setServerMotd(motd ,isshow)```
+(30) ```mc.setServerMotd(motd ,isshow)```
 
  - 设置服务器MOTD，isshow为一个bool值
 
-(29) ```mc.reName(uuid, name)```
+(31) ```mc.reName(uuid, name)```
 
  - 重命名一个玩家
 
-(30) ```mc.runcmdAs(uuid, command)```
+(32) ```mc.runcmdAs(uuid, command)```
 
  - 模拟玩家执行一个命令
 
-(31) ```mc.selectPlayer(uuid)```
+(33) ```mc.selectPlayer(uuid)```
 
  - 查询uuid对应玩家基本信息
 
-(32) ```mc.creatPlayerObject(uuid)```
+(34) ```mc.creatPlayerObject(uuid)```
 
  - 创建玩家指针对象
 
-(33)```mc.creatGUI()```
+(35)```mc.creatGUI()```
 
  - 创建GUI对象
-
-(34) ```mc.MCPYAPIVERSION()```
-
- - 返回当前IronPythonRunner版本
-
-
-### 社区对接API
-
-(1) ```pfapi.AddMoney(playername,value)```
-
- - 增加玩家计分板金钱
-
-(2) ```pfapi.RemoveMoney(playername,value)```
-
- - 扣除玩家计分板金钱
-
-(3) ```pfapi.GetMoney(playername)```
-
- - 获取玩家计分板金钱
-
-(4) ```pfapi.GetUUID(playername)```
-
- - 获取玩家UUID
-
-(5) ```pfapi.HasOpPermission(playername)```
-
- - 返回一个bool值判断玩家是否有op权限
-
-(6) ```pfapi.FeedbackTellraw(playername,msg)```
-
- - 返回tellraw消息发送玩家Actionbar信息
-
-(7) ```pfapi.SendActionbar(playername,msg)```
-
- - 发送玩家Actionbar信息
-
-(8) ```pfapi.AddCommandDescribe(key,describe)```
-
- - 添加指令描述
-
-(9) ```pfapi.DelCommandDescribe(key)```
-
- - 删除指令描述
-
-(10) ```pfapi.ExecuteCmd(cmd)```
-
- - 运行服务器命令(自动拦截刷屏)
-
-(11) ```pfapi.ExecuteCmdAs(playername,cmd)```
-
- - 运行玩家命令(自动拦截刷屏)
 
 ### MC核心玩法相关功能
 
@@ -332,7 +289,7 @@
 
 (7) *mobdie*
 
-    scrname —— 伤害源名称
+    srcname —— 伤害源名称
 
     mobname —— 实体名称
 
