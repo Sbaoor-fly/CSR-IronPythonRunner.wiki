@@ -223,7 +223,7 @@
 |server_command|是|ServerCmdEvent|后台输入指令|
 |load_name|否|LoadNameEvent|加载玩家名字|
 |player_left|否|PlayerLeftEvent|玩家退出|
-|formselect|否|玩家选择表单|
+|formselect|否|FormSelectEvent|玩家选择表单|
 |useitem|是|UseItemEvent|玩家使用物品|
 |placeblock|是|PlacedBlockEvent|玩家放置方块|
 |levelexplode|是|LevelExplodeEvent|方块/实体爆炸|
