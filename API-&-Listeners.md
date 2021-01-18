@@ -227,7 +227,7 @@
 |useitem|是|UseItemEvent|玩家使用物品|
 |placeblock|是|PlacedBlockEvent|玩家放置方块|
 |levelexplode|是|LevelExplodeEvent|方块/实体爆炸|
-|pistonpush|是|活塞推动方块|
+|pistonpush|是|PistonPushEvent|活塞推动方块|
 |blockcmd|是|BlockCmdEvent|命令方块执行命令|
 |npccmd|是|NpcCmdEvent|NPC执行命令|
 |openchest|是|StartOpenChestEvent|开启箱子|
