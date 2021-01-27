@@ -63,6 +63,10 @@
 
  - 返回一个bool值判断文件夹是否存在
 
+(16) ```tool.CreateSqlite()```
+
+ - 创建Sqlite对象
+
 ### MC玩家互动相关功能
 
 (1) ```mc.runcmd(cmd)```
